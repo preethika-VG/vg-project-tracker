@@ -1,0 +1,11 @@
+# Netlify build settings for VG Project Tracker.
+# Secrets are NOT stored here. Set NEXT_PUBLIC_SUPABASE_URL and
+# NEXT_PUBLIC_SUPABASE_ANON_KEY in the Netlify site settings
+# (Site configuration > Environment variables) before the first build.
+
+[build]
+  command = "yarn build"
+
+[build.environment]
+  # Match the Node version used for local development and testing.
+  NODE_VERSION = "22"
